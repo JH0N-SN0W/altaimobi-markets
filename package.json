@@ -1,0 +1,13 @@
+{
+  "name": "altaimobi-markets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Altaimobi Markets — English markets & insights site on Cloudflare Workers",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "manifest": "node scripts/make-manifest.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

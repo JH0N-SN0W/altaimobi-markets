@@ -1,0 +1,12 @@
+name = "altaimobi-markets"
+main = "worker/src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "404-page"
+
+# Custom domain markets.altaimobile.com attached via Cloudflare Workers Domains API.
+# Do not manage ai / ads / shop / apex / ai1–ai100 here.
