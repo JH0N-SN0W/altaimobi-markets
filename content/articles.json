@@ -1,0 +1,317 @@
+[
+  {
+    "id": "fed-fomc-dec-2026",
+    "slug": "fed-fomc-december-8-9-2026",
+    "cardTitle": "Fed sets Dec. 8–9 FOMC with SEP",
+    "headline": "Federal Reserve schedules December 8–9 FOMC meeting with new economic projections",
+    "date": "2026-12-05",
+    "section": "breaking",
+    "category": "Markets",
+    "summary": "The Fed’s calendar marks Dec. 8–9 with an asterisk for a Summary of Economic Projections. The October 28 hold left the funds rate at 3-3/4 to 4 percent.",
+    "image": "fed-eccles.jpg",
+    "imageAlt": "Marriner S. Eccles Federal Reserve Board Building",
+    "imageCaption": "Marriner S. Eccles Federal Reserve Board Building, Washington, D.C. Source: Wikimedia Commons (U.S. government work / public domain). https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+    "sourceLabel": "Federal Reserve FOMC calendars",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "body": [
+      "According to the Federal Reserve’s published FOMC calendars page (last update noted as November 18, 2026), the Committee’s final regularly scheduled meeting of 2026 is set for December 8–9. The calendar marks the meeting with an asterisk, the Fed’s notation for meetings that include a Summary of Economic Projections.",
+      "The same calendar lists the next meeting for January 26–27, 2027. Policy statements and minutes for earlier 2026 meetings are linked from the calendar; the December decision materials will appear there after the meeting ends.",
+      "Markets typically watch both the rate decision and the updated projection materials at asterisked meetings. This note only records the schedule published by the Fed; it does not forecast the vote.",
+      "Primary source: Federal Reserve, “Meeting calendars and information,” https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm."
+    ]
+  },
+  {
+    "id": "fed-hold-oct-2026",
+    "slug": "fed-holds-funds-rate-october-28-2026",
+    "cardTitle": "Fed holds funds rate at 3.75–4%",
+    "headline": "FOMC holds the federal funds rate at 3-3/4 to 4 percent on a 10–2 vote",
+    "date": "2026-10-28",
+    "section": "trending",
+    "category": "Markets",
+    "summary": "On October 28 the Committee kept the target range unchanged. Governors Cook and Hammack dissented in favor of a quarter-point increase.",
+    "image": "fed-eccles.jpg",
+    "imageAlt": "Federal Reserve Board building",
+    "imageCaption": "Federal Reserve Board building. Source: Wikimedia Commons, public domain. https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+    "sourceLabel": "Federal Reserve FOMC statement",
+    "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "body": [
+      "In its October 28, 2026 statement, the Federal Open Market Committee said it decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The Committee also said it is continuing its policy of maintaining ample reserves in the banking system.",
+      "The statement described economic activity as expanding at a strong pace, with resilient domestic spending, strong productivity growth, and robust capital investment. It said job gains have kept pace with the workforce and that the unemployment rate has changed little, while inflation remains elevated.",
+      "The Committee said accumulation of more information will help it determine the policy stance appropriate to ensure a timely return of inflation to the 2 percent goal. Voting against the action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range by 1/4 percentage point.",
+      "Primary source: Federal Reserve press release, October 28, 2026, https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm."
+    ]
+  },
+  {
+    "id": "nvidia-12b25",
+    "slug": "nvidia-form-12b-25-late-10q",
+    "cardTitle": "Nvidia files Form 12b-25 for late 10-Q",
+    "headline": "NVIDIA notifies the SEC it cannot timely file its Form 10-Q for the quarter ended October 25, 2026",
+    "date": "2026-12-04",
+    "section": "breaking",
+    "category": "Equities",
+    "summary": "Form 12b-25 cites an ongoing board investigation, material weaknesses in ICFR, and non-reliance on earlier control conclusions. The company says it intends to file within the extension period.",
+    "image": "silicon-wafer.jpg",
+    "imageAlt": "Silicon wafer with microchips",
+    "imageCaption": "Silicon wafer. Source: Wikimedia Commons / Zephyris, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg",
+    "sourceLabel": "SEC EDGAR — NVIDIA Form 12b-25 (NT 10-Q)",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000095.txt",
+    "body": [
+      "On December 4, 2026, NVIDIA Corporation filed a Form 12b-25 (notification of late filing) with the U.S. Securities and Exchange Commission covering its Form 10-Q for the quarterly period ended October 25, 2026. The filing states the company is unable to file by the prescribed due date without unreasonable effort or expense and intends to file within the extension period.",
+      "The narrative says that on November 8, 2026, following media reports, NVIDIA’s Board commenced an independent investigation related to CEO Jen-Hsun Huang’s relationship with a former executive of Megaspeed International Pte. The filing discusses possible policy or U.S. law issues, including export-control questions, and says the investigation remains ongoing.",
+      "NVIDIA identified material weaknesses in internal control over financial reporting. After discussions with the Audit Committee, the company determined on December 3, 2026 that certain prior conclusions on ICFR and disclosure controls—and the related auditor report insofar as it relates to ICFR—should no longer be relied upon. The filing states these weaknesses did not result in a misstatement of previously issued historical consolidated financial statements.",
+      "The notice also says NVIDIA is re-evaluating controlled-product shipments in Taiwan for compliance and reviewing disclosures following recent Congressional hearings. Primary source: SEC EDGAR accession 0001045810-26-000095."
+    ]
+  },
+  {
+    "id": "nvidia-q3-supplemental",
+    "slug": "nvidia-q3-fy2027-supplemental-revenue",
+    "cardTitle": "Nvidia Q3 revenue $115.8B in supplemental",
+    "headline": "NVIDIA supplemental financials show $115.8 billion revenue for the quarter ended October 25, 2026",
+    "date": "2026-11-17",
+    "section": "trending",
+    "category": "Equities",
+    "summary": "SEC-filed supplemental information lists Q3 revenue of $115.8 billion and nine-month revenue of $293.7 billion. The full 10-Q for that quarter remained pending as of the later Form 12b-25.",
+    "image": "circuit-board.jpg",
+    "imageAlt": "Electronic circuit board",
+    "imageCaption": "Electronic circuit board. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Electronic_circuit_board.jpg",
+    "sourceLabel": "SEC — NVIDIA supplemental financial information",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
+    "body": [
+      "NVIDIA’s Supplemental Financial Information for the quarter ended October 25, 2026, filed with the SEC, reports revenue of $115,844 million for the three months ended October 25, 2026, compared with $57,006 million a year earlier. For the nine months ended October 25, 2026, revenue is listed as $293,681 million versus $147,811 million a year earlier.",
+      "The same document reports net income of $65,287 million for the three-month period and $183,297 million for the nine-month period. It notes that the supplemental package should be read with NVIDIA’s earnings press release and CFO commentary dated November 17, 2026, and with the company’s SEC filings.",
+      "CFO commentary associated with the third-quarter package described Data Center revenue strength and said the company planned to file its 10-Q in the coming weeks. The later Form 12b-25 of December 4 stated that the 10-Q for that quarter had not yet been filed by the prescribed due date.",
+      "Primary source: SEC supplemental financial information HTML filing."
+    ]
+  },
+  {
+    "id": "openai-aws-reinvent",
+    "slug": "openai-aws-expand-partnership-reinvent-2026",
+    "cardTitle": "OpenAI and AWS expand at re:Invent",
+    "headline": "OpenAI and AWS expand partnership with Cyber models on Bedrock and joint engineering support",
+    "date": "2026-12-01",
+    "section": "breaking",
+    "category": "AI Business",
+    "summary": "OpenAI’s December 1 post says eligible AWS customers can access GPT-6 Cyber via Daybreak, with up to $25 million in OpenAI-funded AWS credits and a joint forward-deployed engineering program.",
+    "image": "datacenter.jpg",
+    "imageAlt": "Data center corridor",
+    "imageCaption": "Data-center corridor imagery. Source: Wikimedia Commons (EMBL Heidelberg area imagery used under CC BY-SA via Altaimobi redistributable asset set).",
+    "sourceLabel": "OpenAI — OpenAI and AWS expand partnership at re:Invent",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "body": [
+      "On December 1, 2026, OpenAI published a post describing an expansion of its work with AWS aimed at enterprise cyber defenses and production AI. The company said Cyber models are available on Amazon Bedrock for eligible customers, alongside credits and joint engineering support.",
+      "According to the post, eligible AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue. GPT-6.2 Cyber is described as coming soon to Bedrock. OpenAI said it is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, with $50,000 per eligible customer toward qualifying Daybreak models; credits expire March 31, 2027.",
+      "The post also describes AWS Continuum for code vulnerabilities becoming generally available in Daybreak, and a joint forward-deployed engineering program in which AWS, OpenAI, and OpenAI Deployment Company staff work inside customer environments. It further notes OpenAI models via Amazon Bedrock through AWS AI Factories for on-premises data centers.",
+      "Primary source: https://openai.com/index/openai-aws-reinvent-2026/."
+    ]
+  },
+  {
+    "id": "medgemma-2",
+    "slug": "google-medgemma-2-open-health-model",
+    "cardTitle": "Google releases MedGemma 2",
+    "headline": "Google Research releases MedGemma 2, an open model family for health AI developers",
+    "date": "2026-12-03",
+    "section": "latest",
+    "category": "AI Business",
+    "summary": "Built on Gemma 4, MedGemma 2 is positioned for clinical tooling under clinician oversight, with 26B MoE and on-device E4B sizes.",
+    "image": "hospital.jpg",
+    "imageAlt": "Hospital corridor",
+    "imageCaption": "Hospital corridor. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Hospital.jpg",
+    "sourceLabel": "Google — Introducing MedGemma 2",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "body": [
+      "On December 3, 2026, Google published a blog post introducing MedGemma 2 as its most advanced open model for health AI developers. The post says the model is built on Gemma 4 and trained on an expanded body of clinical knowledge, with applications intended to assist clinicians under oversight.",
+      "Described capabilities include querying patient histories via FHIR, evaluating clinical scores based on guidelines, and citing institutional protocols or literature such as PubMed. Google lists two sizes: MedGemma 2 26B (MoE), said to activate 4B parameters during inference, and MedGemma 2 E4B for on-device deployment.",
+      "The post states MedGemma (the prior generation) has been downloaded more than 10 million times with over 1,000 specialized derivative models, and that foundational research was published in Nature Medicine. Distribution channels named include Hugging Face, LiteRT-LM, llama.cpp, Ollama, and Google Cloud’s Gemini platform.",
+      "Primary source: https://blog.google/innovation-and-ai/technology/health/medgemma-2/."
+    ]
+  },
+  {
+    "id": "pqc-joint",
+    "slug": "tech-firms-joint-statement-post-quantum-cryptography",
+    "cardTitle": "Nine firms back PQC migration",
+    "headline": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle issue joint PQC statement",
+    "date": "2026-12-02",
+    "section": "breaking",
+    "category": "Policy",
+    "summary": "The companies say they strongly support U.S. government guidance to move to NIST post-quantum cryptography standards and to accelerate migration.",
+    "image": "padlock.jpg",
+    "imageAlt": "Padlock",
+    "imageCaption": "Padlock. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Padlock.jpg",
+    "sourceLabel": "Anthropic — Joint statement on transition to post-quantum cryptography",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "body": [
+      "On December 2, 2026, Anthropic published a short joint statement attributed to Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle.",
+      "The statement says the companies strongly support U.S. government guidance urging organizations to move to the algorithms in the NIST Post-Quantum Cryptography standards and to accelerate the migration as soon as possible. It adds that the signatories are working to support organizations and governments in implementing the change across the internet.",
+      "The published text does not set company-specific deadlines or product roadmaps; those details, if any, appear in separate company or agency notices.",
+      "Primary source: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography."
+    ]
+  },
+  {
+    "id": "openai-anthropic-crypto",
+    "slug": "openai-anthropic-cryptography-findings-statement",
+    "cardTitle": "OpenAI and Anthropic on crypto findings",
+    "headline": "OpenAI and Anthropic say unreleased models found weaknesses in some internet cryptography",
+    "date": "2026-12-06",
+    "section": "trending",
+    "category": "Policy",
+    "summary": "A joint statement says the weaknesses are in underlying mathematics, do not affect NIST PQC standards, and are not an immediate public threat. Both firms say they are accelerating their own PQC migration into the first half of 2027.",
+    "image": "padlock.jpg",
+    "imageAlt": "Padlock symbolizing encryption",
+    "imageCaption": "Padlock. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Padlock.jpg",
+    "sourceLabel": "Anthropic — Joint statement on recent advances in cryptography",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "body": [
+      "In a joint statement published by Anthropic, Anthropic and OpenAI said that while testing unreleased models, researchers at each company separately found weaknesses in some of the cryptography that protects the internet. The statement says the weaknesses are in the underlying mathematics and have always existed.",
+      "The companies state that the findings do not affect NIST’s post-quantum standards and are not an immediate threat to the public. They say they reported the weaknesses to the U.S. government and have been consulting on disclosure timing.",
+      "According to the statement, both companies are bringing forward migration of their own systems to post-quantum cryptography into the first half of 2027, with critical systems finishing earlier. They say they have restricted access to the findings, tightened security around the most capable models, and are not publishing methods or exact discovery timelines.",
+      "Primary source: https://www.anthropic.com/news/joint-statement-cryptography."
+    ]
+  },
+  {
+    "id": "openai-dots",
+    "slug": "openai-dots-chatgpt-plus-global",
+    "cardTitle": "OpenAI brings dots to ChatGPT Plus",
+    "headline": "OpenAI expands dots to ChatGPT Plus worldwide and to more plans in Europe",
+    "date": "2026-12-02",
+    "section": "latest",
+    "category": "AI Business",
+    "summary": "OpenAI says dots—proactive personal assistants—are now available globally on Plus, Pro, Business Standard, and Business Premium, and enabled by default on Enterprise.",
+    "image": "keyboard.jpg",
+    "imageAlt": "Computer keyboard",
+    "imageCaption": "Computer keyboard. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Computer_keyboard.jpg",
+    "sourceLabel": "OpenAI — Bringing dots to more people in ChatGPT",
+    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "body": [
+      "On December 2, 2026, OpenAI announced that it is bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area, the United Kingdom, and Switzerland.",
+      "The post describes dots as proactive personal assistants that can take on ongoing responsibilities. It says dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.",
+      "Enterprise teams are invited to try dots at no additional charge through January 13, 2027, with billing described as beginning January 14. The post notes that ChatGPT Work and Codex threads started by a dot still count toward existing usage allowances.",
+      "Primary source: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/."
+    ]
+  },
+  {
+    "id": "f5-zenity",
+    "slug": "f5-to-acquire-zenity",
+    "cardTitle": "F5 to acquire Zenity",
+    "headline": "F5 announces planned acquisition of AI agent security company Zenity",
+    "date": "2026-12-03",
+    "section": "latest",
+    "category": "Deals",
+    "summary": "F5’s corporate announcement frames the deal as combining AI security coverage for users, models, and agents. Confirm definitive terms in F5’s own press materials.",
+    "image": "office-towers.jpg",
+    "imageAlt": "Financial district towers",
+    "imageCaption": "San Francisco Financial District. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Financial_District,_San_Francisco.jpg",
+    "sourceLabel": "F5 — F5 to acquire AI agent security leader Zenity",
+    "sourceUrl": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+    "body": [
+      "F5 published a press release stating it will acquire Zenity, described as an AI agent security company. The company says the combination is intended to create a broader AI security platform protecting users, models, and agents.",
+      "F5 also posted supporting materials dated December 3, 2026, on its investor site. Readers should rely on F5’s press release and investor deck for definitive transaction terms, closing conditions, and outlook commentary.",
+      "This Altaimobi Markets note summarizes the public announcement and points to F5’s own pages; it is not a recommendation regarding F5 securities.",
+      "Primary source: https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity."
+    ]
+  },
+  {
+    "id": "gemini-4-live",
+    "slug": "google-gemini-4-live-translate",
+    "cardTitle": "Google launches Gemini 4 Live",
+    "headline": "Google announces Gemini 4 Live and Gemini 4 Live Translate",
+    "date": "2026-12-02",
+    "section": "latest",
+    "category": "AI Business",
+    "summary": "Google’s product blog describes Live and Live Translate as new real-time Gemini experiences. Use Google’s post for feature scope and availability.",
+    "image": "cloud-sky.jpg",
+    "imageAlt": "Cumulus clouds",
+    "imageCaption": "Cumulus clouds in fair weather. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Cumulus_clouds_in_fair_weather.jpeg",
+    "sourceLabel": "Google — Gemini 4 Live and Gemini 4 Live Translate",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "body": [
+      "Google published a product announcement for Gemini 4 Live and Gemini 4 Live Translate on its official blog. The post positions the features as real-time conversational and translation experiences built on Gemini models.",
+      "Availability, device support, and language coverage are defined in Google’s own documentation and may vary by region and account type. This note does not reproduce marketing claims beyond directing readers to the primary post.",
+      "For product managers and investors tracking Google’s consumer AI surface area, the announcement is another data point in how major platforms package multimodal assistants.",
+      "Primary source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/."
+    ]
+  },
+  {
+    "id": "banking-hearing-export",
+    "slug": "senate-banking-ai-export-controls-hearing",
+    "cardTitle": "Senate Banking AI export-control hearing",
+    "headline": "U.S. Senate Banking Committee holds hearing on protecting America’s AI advantage and export controls",
+    "date": "2026-12-03",
+    "section": "trending",
+    "category": "Policy",
+    "summary": "The Committee’s public hearings calendar lists sessions on oversight of U.S. export controls related to AI. Witness materials and video, when posted, appear on banking.senate.gov.",
+    "image": "us-capitol.jpg",
+    "imageAlt": "United States Capitol",
+    "imageCaption": "United States Capitol west front. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+    "sourceLabel": "U.S. Senate Committee on Banking, Housing, and Urban Affairs — Hearings",
+    "sourceUrl": "https://www.banking.senate.gov/hearings",
+    "body": [
+      "The U.S. Senate Committee on Banking, Housing, and Urban Affairs lists public hearings on its official site. Coverage around early December 2026 described a hearing focused on protecting America’s AI advantage and oversight of U.S. export controls.",
+      "Readers should consult the Committee’s hearings page for the exact title, witness list, prepared statements, and archived video. This Altaimobi Markets note does not paraphrase witness testimony that has not been verified from the Committee record.",
+      "Export-control oversight sits at the intersection of semiconductor policy, national security, and large-cap technology equities—hence its inclusion in a markets briefing.",
+      "Primary index: https://www.banking.senate.gov/hearings."
+    ]
+  },
+  {
+    "id": "what-is-pqc",
+    "slug": "explainer-what-is-post-quantum-cryptography",
+    "cardTitle": "Explainer: post-quantum cryptography",
+    "headline": "Explainer: what “post-quantum cryptography” means for markets and enterprise IT",
+    "date": "2026-12-05",
+    "section": "latest",
+    "category": "Explainers",
+    "summary": "A plain-language note on NIST PQC standards and why December 2026 industry statements matter for long-lived encrypted data.",
+    "image": "library.jpg",
+    "imageAlt": "Library stacks",
+    "imageCaption": "British Library King’s Library tower. Source: Wikimedia Commons / Diliff, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:View_of_the_Kings_Library,_British_Library.jpg",
+    "sourceLabel": "NIST Post-Quantum Cryptography project",
+    "sourceUrl": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+    "body": [
+      "Post-quantum cryptography (PQC) refers to public-key algorithms designed to resist attacks from both classical and quantum computers. NIST has standardized several PQC algorithms (including ML-KEM and ML-DSA in FIPS publications) for key establishment and digital signatures.",
+      "Enterprises care because encrypted traffic and stored ciphertext can be recorded today and decrypted later if today’s algorithms become breakable—often called “harvest now, decrypt later.” Migration timelines therefore affect banks, cloud providers, and any firm with multi-year confidentiality requirements.",
+      "December 2026 statements from U.S. agencies and major technology firms urging faster PQC adoption are part of that migration story. This explainer is educational and is not investment advice.",
+      "Primary reference: https://csrc.nist.gov/projects/post-quantum-cryptography."
+    ]
+  },
+  {
+    "id": "what-is-10q",
+    "slug": "explainer-what-is-form-10q-and-12b25",
+    "cardTitle": "Explainer: Form 10-Q and 12b-25",
+    "headline": "Explainer: Form 10-Q deadlines and what a Form 12b-25 late-filing notice means",
+    "date": "2026-12-05",
+    "section": "latest",
+    "category": "Explainers",
+    "summary": "A short primer for readers encountering NVIDIA’s December 4 late-filing notice.",
+    "image": "nyse.jpg",
+    "imageAlt": "New York Stock Exchange",
+    "imageCaption": "New York Stock Exchange. Source: Wikimedia Commons. https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange.jpg",
+    "sourceLabel": "SEC — Form 12b-25",
+    "sourceUrl": "https://www.sec.gov/files/form12b-25.pdf",
+    "body": [
+      "A Form 10-Q is a quarterly report that most U.S. public companies file with the SEC. Large accelerated filers generally face a 40-day deadline after quarter-end. Missing that deadline without a proper notification can have listing and disclosure consequences.",
+      "Form 12b-25 is a notification of late filing. It explains why the company cannot file on time and typically states an intent to file within a short extension window (for a 10-Q, often within five calendar days of the original due date, subject to the rule text).",
+      "A 12b-25 is not itself a restatement. Markets still read the narrative carefully—especially language about investigations, internal-control weaknesses, or non-reliance on prior control conclusions.",
+      "Primary references: SEC Form 12b-25 information and company-specific EDGAR filings."
+    ]
+  },
+  {
+    "id": "ai-capex-watch",
+    "slug": "markets-note-ai-infrastructure-spend",
+    "cardTitle": "Markets note: AI infrastructure spend",
+    "headline": "Markets note: how official AI-infrastructure announcements feed equity narratives",
+    "date": "2026-12-04",
+    "section": "trending",
+    "category": "Markets",
+    "summary": "A framing piece on reading cloud and semiconductor primary sources—without inventing spend totals not present in those sources.",
+    "image": "server-rack.jpg",
+    "imageAlt": "Server racks",
+    "imageCaption": "Wikimedia Foundation servers. Source: Wikimedia Commons / Victor Grigas, CC BY-SA 3.0.",
+    "sourceLabel": "OpenAI / AWS partnership post (example primary source)",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "body": [
+      "Equity narratives around artificial intelligence often jump from a product announcement to implied capital expenditure. Altaimobi Markets’ approach is narrower: quote what the primary source states, link it, and separate that from third-party estimates.",
+      "Cloud partnership posts (for example OpenAI’s December 1 AWS re:Invent note) describe products, credits, and joint services. Semiconductor supplemental filings describe realized revenue. Neither automatically proves the other’s forward spend.",
+      "Readers comparing AI infrastructure stories should keep a checklist: Is the number in an SEC filing, an earnings release, or a blog post? Is it revenue, backlog, credit, or capacity? Has the company updated or walked back the figure?",
+      "This note is editorial framing, not a forecast."
+    ]
+  }
+]
